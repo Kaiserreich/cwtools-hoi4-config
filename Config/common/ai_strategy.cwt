@@ -603,6 +603,7 @@ enums = {
 	enum[strat_region_strats] = {
 		naval_convoy_raid_region
 		naval_avoid_region
+		naval_invasion_support_priority
 		strategic_air_importance
 		strike_force_home_base
 		naval_dominance
