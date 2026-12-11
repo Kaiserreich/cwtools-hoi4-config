@@ -1,0 +1,5 @@
+### Checks if the country's war participation in any of its wars compares to the right-hand side.
+### The participation is the country's share of its side's war effort, with `1` being 100% and `0` being 0%.
+### Supported operators are `>`, `<` and `=`. The right-hand side may be a script value or a scoped variable.
+## scope = country
+alias[trigger:any_war_participation] = variable_field
